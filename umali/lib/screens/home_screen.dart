@@ -3,6 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:umali/constant.dart';
 import 'package:umali/screens/newsfeed_screen.dart';
 import 'package:umali/screens/notifications_screen.dart';
+import 'package:umali/screens/profile_screen.dart';
 import 'package:umali/widget/custom_text.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -78,14 +79,7 @@ class _HomeScreenState extends State<HomeScreen> {
               color: fbDarkPrimary,
             ),
           ),
-          Center(
-            child: CustomText(
-              text: 'Jushell Umali • Profile',
-              fontSize: ScreenUtil().setSp(16),
-              color: fbDarkPrimary,
-              fontWeight: FontWeight.bold,
-            ),
-          ),
+          const ProfileScreen(),
         ],
       ),
       bottomNavigationBar: BottomNavigationBar(
